@@ -1,0 +1,99 @@
+
+/* Main page */
+.container {
+  min-height: 100vh;
+  text-align: center;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  background-color: #eef2f7;
+}
+
+/* Main heading */
+.container h1 {
+  color: #222;
+  margin-bottom: 30px;
+}
+
+/* Product card */
+.product-card {
+  background-color: white;
+  width: 350px;
+  max-width: 100%;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Product title */
+.product-card h2 {
+  color: #333;
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+/* Price */
+.price {
+  color: green;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Discount */
+.discount {
+  color: #e63946;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+/* Tags heading */
+.product-card h3 {
+  margin-top: 25px;
+  color: #333;
+}
+
+/* Tag container */
+.tags {
+  margin-top: 15px;
+}
+
+/* First tag */
+.first-tag {
+  display: inline-block;
+  background-color: #007bff;
+  color: white;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 6px;
+}
+
+/* Other tags */
+.tag {
+  display: inline-block;
+  background-color: #ddd;
+  color: black;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 6px;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  margin-top: 100px;
+  color: #007bff;
+}
+
+/* Error */
+.error {
+  text-align: center;
+  margin-top: 100px;
+  color: red;
+}
+
+/* Footer */
+.footer {
+  color: #777;
+  font-size: 13px;
+  margin-top: 25px;
+}
